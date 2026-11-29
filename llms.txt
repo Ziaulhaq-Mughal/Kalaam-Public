@@ -1,0 +1,15 @@
+# Kalaam
+
+> Kalaam — stories of history's heroes, in Urdu. Researched, story-style Urdu articles on the great figures of history: conquerors, rulers and poets whose lives still teach lessons today.
+
+## Articles
+- [Salahuddin Ayyubi — Conqueror of Jerusalem, King of Character](https://kalaam.pages.dev/articles/salahuddin-ayyubi/): How a book-loving young man became the terror of kings: Hattin, the return of Jerusalem, and the chivalry of Salahuddin Ayyubi — a full Urdu story.
+- [Muhammad bin Qasim — The Young Commander Who Conquered Sindh](https://kalaam.pages.dev/articles/muhammad-bin-qasim/): The story of Muhammad bin Qasim, the teenage commander who crossed deserts and seas to conquer Sindh in 712 CE — told in Urdu on Kalaam.
+- [Tipu Sultan — The Tiger of Mysore and His Last Stand](https://kalaam.pages.dev/articles/tipu-sultan/): Tipu Sultan, the Tiger of Mysore: rockets, resistance and the last stand at Seringapatam in 1799 — the full story in Urdu on Kalaam.
+- [Khalid bin Walid — The Sword of Allah Who Never Lost a Battle](https://kalaam.pages.dev/articles/khalid-bin-walid/): Khalid bin Walid never lost a battle. The story of the Sword of Allah — Yarmouk, Qadisiyyah and a life of unmatched generalship, in Urdu.
+- [Allama Iqbal — The Poet-Philosopher Who Dreamed a Nation](https://kalaam.pages.dev/articles/allama-iqbal/): Allama Iqbal: the poet-philosopher whose Allahabad Address of 1930 changed history — his life, poetry and idea of Khudi, in Urdu on Kalaam.
+- [Sher Shah Suri — The King Who Built the Grand Trunk Road](https://kalaam.pages.dev/articles/sher-shah-suri/): Sher Shah Suri ruled only five years — yet built the Grand Trunk Road, a postal system and an administration that outlived empires. His story, in Urdu.
+- [Sultan Muhammad Fatih — The Conquest of Constantinople](https://kalaam.pages.dev/articles/sultan-muhammad-fatih/): In 1453 a 21-year-old sultan did what no army had done for 1,100 years. The conquest of Constantinople by Sultan Muhammad Fatih — in Urdu.
+
+## About
+- [Home](https://kalaam.pages.dev/)
